@@ -1,0 +1,11 @@
+.myInput {
+  background: transparent;
+  outline: none;
+  width: 100px;
+  color: #1a1a1a;
+}
+.myInput:active {
+  outline: none;
+}
+
+/*# sourceMappingURL=VehicleRow.module.css.map */
